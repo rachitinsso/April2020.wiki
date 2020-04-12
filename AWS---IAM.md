@@ -16,3 +16,20 @@ Identity Access Management (IAM) offers the following :
 2) Groups : A collection of users. Each user in the group will inherit the permissions of the group.
 3) Policies : Policies are made up of documents, called policy documents. These documents are in a format called JSON and they give permissions as to what a User/ Group / Role is able to do.
 4) Roles: You create roles and and assign them to AWS Resources.
+
+# Welcome to Identity and Access Management :
+1) IAM users sign-in link ( you can customize it and share with users)
+2) First Step to secure your root account with multifactor authentication (MFA).
+3) Create User -> Assign it to the group -> group is attached to a policy
+
+Policy (Administrator Access):
+{
+  "Version":"2012-10-17",
+  "Statement" : [
+{
+"Effect":"Allow",
+"Action":"*",
+"Resource":"*"
+}
+]
+}
