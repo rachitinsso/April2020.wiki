@@ -7,4 +7,8 @@ Identity Access Management (IAM) offers the following :
 4) Identity Federation (including Active Directory, Facebook, LinkedIn etc.)
 5) Multifactor Authentication
 6) Provide temporary access for users/devices and services where necessary.
+7) Allows you to setup your own password rotation policy.
+8) Integrates with many different AWS services.
+9) Supports PCI DSS Compliance.
+
 
