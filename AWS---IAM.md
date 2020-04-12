@@ -56,3 +56,5 @@ What is Resilience ?
 Resilience is the ability of an architecture to continue providing the same quality of service even if some of its resources become inaccessible. For example, if one of your web servers falls over, the website continues to work properly.
 
 AWS has several choices that provide your architectures resilience, such as the RDS Multi-AZ deployment that allows you to have multiple databases with different datacenters, so if a datacenter with your database fails, the other replications take over. You can also do this with your web servers and ELB service to redirect your traffic only to the operational servers.
+
+https://www.artifakt.io/blog/2018/01/news/cto-advice-scalability-resilience-with-aws-7599
