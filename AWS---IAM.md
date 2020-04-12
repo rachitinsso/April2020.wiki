@@ -38,3 +38,21 @@ Policy (Administrator Access):
 
 5) Role : A role is created for a service like EC2, Lambda to give access to another service by leveraging policy.
 
+-------------------
+#Billing Alarm : Cloud Watch -> Alarms -> Create Alarms
+Specify Metric and Conditions
+
+Create a topic using SNS (Simple Notification Service)
+and then furnish your email, get email and subscribe to that topic.
+
+--------------------
+#Auto Scaling
+What is Scalability?
+Scalability is the capacity for an architecture to grow vertically (increasing the power of the machines) or horizontally (adding new machines) depending on the parameter
+
+AWS has an auto-scaling service that automatically resizes your instance clusters. You set the minimum and maximum number of your instance pool. The machines will start and stop automatically according to your needs and within your limits.
+
+What is Resilience ?
+Resilience is the ability of an architecture to continue providing the same quality of service even if some of its resources become inaccessible. For example, if one of your web servers falls over, the website continues to work properly.
+
+AWS has several choices that provide your architectures resilience, such as the RDS Multi-AZ deployment that allows you to have multiple databases with different datacenters, so if a datacenter with your database fails, the other replications take over. You can also do this with your web servers and ELB service to redirect your traffic only to the operational servers.
