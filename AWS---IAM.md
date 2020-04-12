@@ -36,3 +36,5 @@ Policy (Administrator Access):
 
 4) Manage Password Policy : Password length, required at least one upper case etc.
 
+5) Role : A role is created for a service like EC2, Lambda to give access to another service by leveraging policy.
+
