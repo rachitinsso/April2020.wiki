@@ -47,14 +47,17 @@ and then furnish your email, get email and subscribe to that topic.
 
 --------------------
 #Auto Scaling
-What is Scalability?
+#What is Scalability?
 Scalability is the capacity for an architecture to grow vertically (increasing the power of the machines) or horizontally (adding new machines) depending on the parameter
 
 AWS has an auto-scaling service that automatically resizes your instance clusters. You set the minimum and maximum number of your instance pool. The machines will start and stop automatically according to your needs and within your limits.
 
-What is Resilience ?
+#What is Resilience ?
 Resilience is the ability of an architecture to continue providing the same quality of service even if some of its resources become inaccessible. For example, if one of your web servers falls over, the website continues to work properly.
 
 AWS has several choices that provide your architectures resilience, such as the RDS Multi-AZ deployment that allows you to have multiple databases with different datacenters, so if a datacenter with your database fails, the other replications take over. You can also do this with your web servers and ELB service to redirect your traffic only to the operational servers.
 
 https://www.artifakt.io/blog/2018/01/news/cto-advice-scalability-resilience-with-aws-7599
+
+#Amazon CloudFront
+Amazon CloudFront is a fast content delivery network (CDN) service that securely delivers data, videos, applications, and APIs to customers globally with low latency, high transfer speeds, all within a developer-friendly environment.
