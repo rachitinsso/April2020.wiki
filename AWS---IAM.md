@@ -33,3 +33,6 @@ Policy (Administrator Access):
 }
 ]
 }
+
+4) Manage Password Policy : Password length, required at least one upper case etc.
+
