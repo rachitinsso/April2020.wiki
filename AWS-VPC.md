@@ -21,6 +21,21 @@ Architecture of VPC 👍
 
 Public Subnet EC2 is accessible over internet. Private Subnet is only accessed via Public Subnet EC2 SSH.
 
+Private IP Address :
+10.0.0.0 - 10.255.255.255
+172.16.0.0 - 172.31.255.255
+192.168.0.0 - 192.168.255.255 
+
+What can we do with a VPC?
+1) Launch instances into a subnet of your choosing
+2) Assign custom IP address ranges in each subnet
+3) Configure route tables between subnets
+4) Create internet gateways and attach it to our VPCs
+5) Better Security control over AWS resources.
+6) Instance Security Groups
+7) Subnet network ACL
+
+
 
 
 
