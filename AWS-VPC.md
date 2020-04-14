@@ -69,6 +69,8 @@ You must disable source/destination check on this instance. EC2 by default check
 
 Now, create a route, for custom VPC, we need to alter the route table. add 0.0.0.0/0 for internet and target should be our net instance.
 
+This architecture is not suitable for a large number of private subnet EC2 instances. This NAT Instance would be a single point of failure.
+
 NAT Gateway : It is a high available Gateway for private SN to connect to internet without becoming public.
 
 
