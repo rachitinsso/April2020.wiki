@@ -35,6 +35,22 @@ What can we do with a VPC?
 6) Instance Security Groups
 7) Subnet network ACL
 
+## Default VPC : 
+1. User friendly, allows you to immidiately deploy instances.
+2. All subnet of VPC have route out to internet. (accessible to internet)
+3. Each EC2 instace has both public and private IP address.
+## VPC Peering : 
+One VPC can connect to other via direct network route using private IP address.
+
+## Custom VPC : 
+By Default,
+1) Security Group
+2) Network ACL
+3) Route Table
+4) Router
+
+chmod 400 mykp.pem
+
 
 
 
