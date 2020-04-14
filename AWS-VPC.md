@@ -55,7 +55,7 @@ It won't create any subnets, nor will it create a default internet gateway.
 You can only have 1 internet Gateway per VPC
 Security Groups can't span VPCs.
 
-
+SSH abc@ipaddress -i mykp.pem
 
 
 
