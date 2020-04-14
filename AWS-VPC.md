@@ -1,4 +1,4 @@
-Amazon VPC (Virtual Private Cloud) : It lets you provision logically isolated section of AWS where you can launch AWS resources in a virtual network that you define.
+Amazon VPC (Virtual Private Cloud) : It lets you provision logically isolated section of AWS where you can launch AWS resources in a virtual network that you define. Virtual Private Data Center.
 
 Complete control 👍
 1. Your IP address range.
