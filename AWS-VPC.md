@@ -57,6 +57,20 @@ Security Groups can't span VPCs.
 
 SSH abc@ipaddress -i mykp.pem
 
+# NAT Instance & NAT Gateways 
+----------------------------------
+For a EC2 instance in private SubNet to connect to internet.
+
+NAT Instance : It is a EC2 instance
+
+EC2 -> community AMI -> NAT -> Network (custom VPC) -> public SN -> security group -> launch EC2
+
+You must disable source/destination check on this instance. EC2 by default checks to be the source/destination.
+
+Now, create a route, for custom VPC, we need to alter the route table. add 0.0.0.0/0 for internet and target should be our net instance.
+
+NAT Gateway : It is a high available Gateway for private SN to connect to internet without becoming public.
+
 
 
 
