@@ -82,6 +82,8 @@ You should not create a NAT gateway in one AZ to make it single point of failure
 # Network ACL : Whenever we create NACL it by default deny everything.
  Then, we need to allow inbound and outbound access rules.
 
+Rules are executed in chronological order. If you wanna add Deny rule it should be before Allow rule.
 
+VPC automatically comes with default network ACL, and by default it allows all outbound and inbound traffic.
 
 
