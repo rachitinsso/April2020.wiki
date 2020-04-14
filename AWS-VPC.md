@@ -79,11 +79,20 @@ Edit Root Table : Add 0.0.0.0/0 and TARGET as NAT Gateway.
 
 You should not create a NAT gateway in one AZ to make it single point of failure. Instead, you should make it available in each AZ. you should ensure routing to the NAT gateway in the same AZ.
 
-# Network ACL : Whenever we create NACL it by default deny everything.
- Then, we need to allow inbound and outbound access rules.
+# Network ACL :
+*  Whenever we create NACL it by default deny everything.
+*  Then, we need to allow inbound and outbound access rules.
 
-Rules are executed in chronological order. If you wanna add Deny rule it should be before Allow rule.
+* Rules are executed in chronological order. If you wanna add Deny rule it should be before Allow rule.
 
-VPC automatically comes with default network ACL, and by default it allows all outbound and inbound traffic.
+* VPC automatically comes with default network ACL, and by default it allows all outbound and inbound traffic.
+
+* Each subnet in your VPC must be associated with a network ACL. if you dont explicitly associate a subnet with a NACL, * * the subnet is automatically associated with default network ACL.
+
+* Block IP address using ACL and not security groups.
+* ACL can associate with multiple subnet. but, subnet can associate with only one ACL.
+* They are stateless; responses to inbound traffic are subject to the rules for outbound traffic. (Vice Versa)
 
 
+
+ 
