@@ -73,6 +73,12 @@ This architecture is not suitable for a large number of private subnet EC2 insta
 
 NAT Gateway : It is a high available Gateway for private SN to connect to internet without becoming public.
 
+VPC Dashboard -> Net Gateway -> Choose Subnet as public subnet -> Create New Elastic IP 
+
+Edit Root Table : Add 0.0.0.0/0 and TARGET as NAT Gateway.
+
+You should not create a NAT gateway in one AZ to make it single point of failure. Instead, you should make it available in each AZ. you should ensure routing to the NAT gateway in the same AZ.
+
 
 
 
