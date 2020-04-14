@@ -51,6 +51,9 @@ By Default,
 
 chmod 400 mykp.pem
 
+It won't create any subnets, nor will it create a default internet gateway.
+
+
 
 
 
