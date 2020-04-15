@@ -44,7 +44,7 @@ One VPC can connect to other via direct network route using private IP address.
 
 ## Custom VPC : 
 By Default,
-1) Security Group
+1) Security Group - to open port like 80, 443. Only do for inbound and dont worry about outbound
 2) Network ACL
 3) Route Table
 4) Router
@@ -82,7 +82,7 @@ You should not create a NAT gateway in one AZ to make it single point of failure
 # Network ACL :
 *  Whenever we create NACL it by default deny everything.
 *  Then, we need to allow inbound and outbound access rules.
-
+*  Stateless, Inbound and Outbound.
 * Rules are executed in chronological order. If you wanna add Deny rule it should be before Allow rule.
 
 * VPC automatically comes with default network ACL, and by default it allows all outbound and inbound traffic.
