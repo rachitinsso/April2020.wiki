@@ -93,6 +93,32 @@ You should not create a NAT gateway in one AZ to make it single point of failure
 * ACL can associate with multiple subnet. but, subnet can associate with only one ACL.
 * They are stateless; responses to inbound traffic are subject to the rules for outbound traffic. (Vice Versa)
 
+-------------------------
+# ELB & VPC: 
+## Application LB
+When you are provisioning a load balancer. You will need atleast two public subnets.
 
-
+## Network LB
+## Classic LB
  
+--------------------------------
+#VPC Flow Logs
+It captures IP traffic going to and from network interface in your VPC. It is stored in using Amazon CLoudWatch logs.
+
+-------------------------------
+#Bastions
+Bastions is used to securely administer EC2 instances (Using SSH or RDP).
+You cannot use NAT gateway as Bastion Host.
+--------------------------------
+
+# Direct Connect 
+Direct Connect directly connects your data center to AWS
+
+---------------------------------
+# What is A VPC Endpoint?
+A VPC endpoint enables you to privately connect your VPC to supported AWS services and VPC endpoint services powered by PrivateLink without requiring an internet gateway, NAT device, VPN connection, or AWS Direct Connect connection.
+
+2 types : 
+Interface endpoint : Elastic network interface with private IP address that serves as an entry point for traffic destined to supported services.
+
+Gateway : looks like a NAT gateway
