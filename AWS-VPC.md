@@ -122,3 +122,7 @@ A VPC endpoint enables you to privately connect your VPC to supported AWS servic
 Interface endpoint : Elastic network interface with private IP address that serves as an entry point for traffic destined to supported services.
 
 Gateway : looks like a NAT gateway
+
+-------------------------------
+HA VPN
+You can create high availability using Autoscaling Groups, multiple subnets in different AZs, and a script to automate failover.
