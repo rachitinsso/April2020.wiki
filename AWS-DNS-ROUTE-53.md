@@ -22,7 +22,12 @@ Routing will be based on latency with respect to user.
 This is used when you want to create an active/passive set up. Route 53 will monitor the health of your primary site using a health check.
 
 5) Geolocation Routing
-6) Geoproximity Routing
-7) Multivalue Answer Routing
+based on geolocations your traffic will be sent. It can be based on your continents or countries.
 
+6) Geoproximity Routing
+based on geolocation of your user and resource. this is based on traffic flow. you need to create a traffic policy.
+co-ordinates, x and y axis
+
+7) Multivalue Answer Routing
+it is simple routing + health check up
  
