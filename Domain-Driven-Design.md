@@ -1,0 +1,6 @@
+Domain Driven Design : Is to design the service with respect to your domain/business.
+
+[Youtube :: Domain Driven Design](https://www.youtube.com/watch?v=NNFJREcalc0&list=PLZBNtT95PIW3BPNYF5pYOi4MJjg_boXCG&index=2)
+It gives you two tools : 
+1) Strategic Design Tool - Design Pattern/War/Class/Object etc. 
+2) Tactic Design Tool - Sub-domain 
