@@ -11,5 +11,5 @@ Think in terms of context
 
 ### Ubiquitous Language : Every one should use same terminology.
 
-Domain -> Sub-Domain -> Bounded Context -> Domain Model
+Domain -> Sub-Domain -> Bounded Context -> Domain Model -> We have Ubiquitous language for each bounded context
 
