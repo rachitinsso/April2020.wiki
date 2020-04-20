@@ -51,8 +51,15 @@ Lowest cost storage class where a retrieval time of 12 hours is acceptable.
 
 * Control access to buckets using either a bucket ACL or using bucket policies.
 
+## S3 Pricing Tiers :
 
+
+## Lifecycle Mgmt :
+
+Lifecycle rule -> Storage class transition
+
+Current Version -> Transition to Standard-IA after 30 days
+                -> Transition to Amazon Glacier after 60 days
                 
-
 
 
