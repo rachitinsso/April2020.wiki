@@ -68,5 +68,5 @@ Previous Version -> Transition to Standard-IA after 30 days
 * Object Expiration
 Current Version and Previous Version
 
-
+### Cross-Region Replication
 
