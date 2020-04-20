@@ -49,6 +49,7 @@ Lowest cost storage class where a retrieval time of 12 hours is acceptable.
 5. Transfer Acceleration : It takes advantage of Amazon CloudFront's globally distributed edge locations.As the data arrives at the edge location, data is routed to Amazon S3 over optimized network path.
 6. Cross Region Replication
 
+* Control access to buckets using either a bucket ACL or using bucket policies.
 
 
                 
