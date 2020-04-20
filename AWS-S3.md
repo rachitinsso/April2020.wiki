@@ -5,17 +5,47 @@ S3 : It is object storage. It allows you to upload file and stored in Buckets.
 * S3 is object based and it consists of : 
   a) Key - Name of object
   b) Value
-  c) Version ID
+  c) Version ID (Important for Versioning)
   d) Metadata
   e) Sub resource
      Access contol list
      torrent
 
 How does consistency work for S3?
-* Read after Write consistency for PUTS of new objects.
-* Eventual consistency for overwriting PUTS and DELETES.
+* Read after Write consistency for PUTS of new objects. (You are able to read immediately)
+* Eventual consistency for overwriting PUTS and DELETES. (Can take sometime to propagate)
 
 Availability : 99.9% avail
 Durability : 99.11*9s
+
+S3 Storage Classes : 
+
+### 1. S3 Standard: 
+* 99.99% availability and 99.11 9s % durability
+* Stored redundantly across multiple devices in multiple facilities
+* It is designed to sustain the loss of 2 facilities concurrently
+
+### 2. S3 - IA (Infrequently Accessed) : 
+1) IA but requires rapid access when needed.
+2) Lower fee than S3, but you are charged a retrieval fee.
+
+### 3. S3 One Zone - IA : 
+1) Low cost option for IA data but do not require multiple AZ data resilience.
+
+### 4. S3 - Intelligent Tiering
+1) Optimize costs by automatically moving data to the most cost-effective access tier based on ML.
+
+### 5. S3 Glacier
+Secure, durable, and low-cost storage class for data archiving. Retrieval times configurable from minutes to hours.
+
+### 6. S3 Glacier Deep Archive
+Lowest cost storage class where a retrieval time of 12 hours is acceptable.
+
+
+
+
+
+                
+
 
 
