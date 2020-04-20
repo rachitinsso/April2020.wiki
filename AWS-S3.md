@@ -46,7 +46,8 @@ Lowest cost storage class where a retrieval time of 12 hours is acceptable.
 2. Requests
 3. Storage Management Pricing
 4. Data Transfer Pricing
-
+5. Transfer Acceleration
+6. Cross Region Replication
 
 
 
