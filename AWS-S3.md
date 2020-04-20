@@ -56,7 +56,7 @@ Lowest cost storage class where a retrieval time of 12 hours is acceptable.
 
 ## Lifecycle Mgmt :
 
-Lifecycle rule -> Storage class transition
+* Lifecycle rule -> Storage class transition
 
 Current Version -> Transition to Standard-IA after 30 days
                 -> Transition to Amazon Glacier after 60 days
@@ -65,5 +65,8 @@ Current Version -> Transition to Standard-IA after 30 days
 Previous Version -> Transition to Standard-IA after 30 days
                 -> Transition to Amazon Glacier after 60 days 
                 
+* Object Expiration
+Current Version and Previous Version
+
 
 
