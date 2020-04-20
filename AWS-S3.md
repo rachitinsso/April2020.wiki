@@ -41,6 +41,11 @@ Secure, durable, and low-cost storage class for data archiving. Retrieval times 
 ### 6. S3 Glacier Deep Archive
 Lowest cost storage class where a retrieval time of 12 hours is acceptable.
 
+## You are charged for S3 in the following ways :
+1. Storage
+2. Requests
+3. Storage Management Pricing
+4. Data Transfer Pricing
 
 
 
