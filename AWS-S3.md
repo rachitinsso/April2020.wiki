@@ -46,7 +46,7 @@ Lowest cost storage class where a retrieval time of 12 hours is acceptable.
 2. Requests
 3. Storage Management Pricing
 4. Data Transfer Pricing
-5. Transfer Acceleration
+5. Transfer Acceleration : It takes advantage of Amazon CloudFront's globally distributed edge locations.As the data arrives at the edge location, data is routed to Amazon S3 over optimized network path.
 6. Cross Region Replication
 
 
