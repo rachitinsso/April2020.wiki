@@ -60,6 +60,10 @@ Lifecycle rule -> Storage class transition
 
 Current Version -> Transition to Standard-IA after 30 days
                 -> Transition to Amazon Glacier after 60 days
+
+
+Previous Version -> Transition to Standard-IA after 30 days
+                -> Transition to Amazon Glacier after 60 days 
                 
 
 
