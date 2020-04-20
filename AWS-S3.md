@@ -70,3 +70,4 @@ Current Version and Previous Version
 
 ### Cross-Region Replication
 
+You have to set replication rule.
