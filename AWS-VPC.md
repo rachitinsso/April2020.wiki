@@ -126,3 +126,11 @@ Gateway : looks like a NAT gateway
 -------------------------------
 HA VPN
 You can create high availability using Autoscaling Groups, multiple subnets in different AZs, and a script to automate failover.
+
+-----------------------------------
+VPC Peering : https://docs.aws.amazon.com/vpc/latest/peering/what-is-vpc-peering.html
+
+A VPC Peering connection is the connection between two VPCs using Private IPv4 or IPv6. They share resources as if they are on the same network. VPC peering utilizes Amazon backbone network and not dependent on internet. This way it is protected from exploits like DDoS attacks.
+
+
+
