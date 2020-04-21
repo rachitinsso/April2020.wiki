@@ -13,7 +13,7 @@ you can leverage multiple layers of security using Security Groups and Network A
 You can create a Hardware VPN  connection between your corporate data center and your VPC and leverage the AWS as an extension of your corporate Datacenter.
 
 Architecture of VPC 👍 
-1. AZ is having VPC.
+1. Region is having VPC.
 2. Two ways to enter Internet Gateway and Virtual Private Gateway.
 3. Router routes to Route Table.
 4. Then it goes to Network ACL which is very much like a firewall. These are stateless and can allow or deny rules. It can block specific IP addresses.(ACL- Access Control List)
